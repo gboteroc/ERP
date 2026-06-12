@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#6c5ce7" />
+  <title>Piedra, Papel o Tijera</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Piedra, Papel o Tijera</h1>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">Tú</span>
+        <span id="player-score" class="score-value">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">Empates</span>
+        <span id="tie-score" class="score-value">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">CPU</span>
+        <span id="cpu-score" class="score-value">0</span>
+      </div>
+    </section>
+
+    <section class="arena">
+      <div class="player">
+        <div id="player-hand" class="hand">❔</div>
+        <span class="player-label">Tú</span>
+      </div>
+      <div class="vs">VS</div>
+      <div class="player">
+        <div id="cpu-hand" class="hand">❔</div>
+        <span class="player-label">CPU</span>
+      </div>
+    </section>
+
+    <p id="result-text" class="result-text">Elige tu jugada</p>
+
+    <section class="choices">
+      <button class="choice-btn" data-choice="piedra" aria-label="Piedra">
+        <span class="emoji">🪨</span>
+        <span class="choice-name">Piedra</span>
+      </button>
+      <button class="choice-btn" data-choice="papel" aria-label="Papel">
+        <span class="emoji">📄</span>
+        <span class="choice-name">Papel</span>
+      </button>
+      <button class="choice-btn" data-choice="tijera" aria-label="Tijera">
+        <span class="emoji">✂️</span>
+        <span class="choice-name">Tijera</span>
+      </button>
+    </section>
+
+    <button id="reset-btn" class="reset-btn">Reiniciar marcador</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
